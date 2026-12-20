@@ -17,6 +17,7 @@ Logiciel pour systèmes connectés et distribués : architecture, conteneurs, s�
 | **Turath** | PFE Licence : visite guidée réelle et virtuelle d'un musée — cartes, QR codes, audio, quiz — Flutter, Firebase | Code privé (projet de groupe) — démo sur demande |
 | **Reachable** | Détection et correction automatique des dépendances vulnérables, tests en conteneurs isolés, rapports IA — FastAPI, React, Docker | [reachable](https://github.com/brinis-aya/reachable) |
 | **Cabinet Dermo Lilyan** | Site vitrine (WebGL) et application de gestion du cabinet — JavaScript, Supabase | [cabinet-lilyan](https://github.com/brinis-aya/cabinet-lilyan) · [site](https://brinis-aya.github.io/cabinet-lilyan/) |
+| **وهجُها (Wahjuha)** | Livre numérique interactif en arabe : lecture, vidéos intégrées, partage par QR code — HTML, CSS, JavaScript | Code privé (projet client) — démo sur demande |
 | **UniWork** | Mise en relation étudiants / clients — HTML, CSS, JavaScript | [uniwork](https://github.com/brinis-aya/uniwork) · [démo](https://brinis-aya.github.io/uniwork/) |
 
 **Contact :** [LinkedIn — aya-brinis](https://www.linkedin.com/in/aya-brinis)
